@@ -1,0 +1,272 @@
+:root {
+  --bg: #0c1110;
+  --bg-2: #141c1a;
+  --card: #18211e;
+  --line: #2a3833;
+  --text: #e8efe9;
+  --muted: #93a39b;
+  --accent: #d6ff4b;
+  --accent-2: #7dffc3;
+  --danger: #ff8a6b;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(214, 255, 75, 0.08), transparent 50%),
+    radial-gradient(900px 400px at 100% 0%, rgba(125, 255, 195, 0.08), transparent 45%),
+    var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.brand small,
+.wallet,
+.note,
+footer,
+td small {
+  color: var(--muted);
+}
+
+.mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: #111;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.hero h1 {
+  font-family: 'IBM Plex Serif', serif;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  margin: 8px 0 16px;
+  max-width: 16ch;
+}
+
+.eyebrow {
+  color: var(--accent-2);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.lede {
+  max-width: 62ch;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 28px 0 36px;
+}
+
+.stat,
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.stat {
+  padding: 16px;
+}
+
+.stat span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stat strong {
+  font-size: 1.3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 18px;
+}
+
+.card {
+  padding: 22px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tabs button,
+.primary {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.tabs button {
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 10px;
+  border-bottom: 2px solid transparent;
+}
+
+.tabs button.active {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+}
+
+.amount {
+  display: flex;
+  align-items: center;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0 12px;
+}
+
+.amount input {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  color: var(--text);
+  font-size: 1.4rem;
+  padding: 14px 0;
+  outline: none;
+}
+
+.preview,
+.meta li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.preview {
+  margin: 16px 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.meta {
+  list-style: none;
+  padding: 0;
+  color: var(--muted);
+}
+
+.primary {
+  width: 100%;
+  margin-top: 8px;
+  background: var(--accent);
+  color: #111;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.status {
+  color: var(--accent-2);
+}
+
+.flow {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.validators {
+  margin-top: 18px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+td small {
+  display: block;
+  font-size: 11px;
+}
+
+footer {
+  margin-top: 28px;
+  font-size: 13px;
+}
+
+.wallet-adapter-button {
+  background: var(--bg-2) !important;
+  border: 1px solid var(--line) !important;
+}
+
+@media (max-width: 860px) {
+  .stats,
+  .grid,
+  .topbar {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  nav {
+    display: none;
+  }
+}
