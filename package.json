@@ -1,0 +1,38 @@
+{
+  "name": "solana-liquid-staking-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MEV-enhanced liquid staking protocol for Solana (Marinade/Jito-inspired)",
+  "license": "MIT",
+  "workspaces": [
+    "sdk",
+    "cli",
+    "keeper",
+    "app"
+  ],
+  "scripts": {
+    "build:program": "anchor build",
+    "test:program": "anchor test",
+    "build:sdk": "yarn workspace @demo/sdk build",
+    "build:cli": "yarn workspace @demo/cli build",
+    "build:keeper": "yarn workspace @demo/keeper build",
+    "build:app": "yarn workspace @demo/app build",
+    "dev:app": "yarn workspace @demo/app dev",
+    "lint": "yarn workspaces run lint",
+    "typecheck": "yarn workspaces run typecheck"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@coral-xyz/anchor": "^0.30.1",
+    "@types/bn.js": "^5.1.5",
+    "@types/chai": "^4.3.16",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "^20.14.10",
+    "chai": "^4.5.0",
+    "mocha": "^10.7.0",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.5.4"
+  }
+}
